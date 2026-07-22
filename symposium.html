@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Symposium Registration Form</title>
+    <link rel="stylesheet" href="symp.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Symposium Registration Form</h1>
+
+    <form action="#">
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your full name" required>
+
+        <label>College Name</label>
+        <input type="text" placeholder="Enter your college name" required>
+
+        <label>Department</label>
+        <select required>
+            <option value="">Select Department</option>
+            <option>Computer Science</option>
+            <option>Information Technology</option>
+            <option>Electronics and Communication</option>
+            <option>Electrical and Electronics</option>
+            <option>Mechanical</option>
+            <option>Civil</option>
+        </select>
+
+        <label>Year of Study</label>
+        <select required>
+            <option value="">Select Year</option>
+            <option>I Year</option>
+            <option>II Year</option>
+            <option>III Year</option>
+            <option>IV Year</option>
+        </select>
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter your phone number" required>
+
+        <label>Gender</label>
+        <div class="radio-group">
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+        </div>
+
+        <label>Events Interested</label>
+        <div class="checkbox-group">
+            <input type="checkbox"> Paper Presentation<br>
+            <input type="checkbox"> Project Expo<br>
+            <input type="checkbox"> Technical Quiz<br>
+            <input type="checkbox"> Coding Contest<br>
+            <input type="checkbox"> Poster Presentation
+        </div>
+
+        <label>Upload Abstract</label>
+        <input type="file">
+
+        <label>Additional Remarks</label>
+        <textarea rows="4" placeholder="Enter your remarks"></textarea>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+    </form>
+</div>
+
+</body>
+</html>
